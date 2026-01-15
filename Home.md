@@ -7,11 +7,11 @@ It is designed to explore advanced OS concepts, including memory management, cus
 
 ## 📝 Quick Links
 
-- [How to Build & Run](How-to-Build-and-Run) – Step-by-step guide to compile and run keonOS
-- [Kernel Architecture](Kernel-Architecture) – Overview of kernel subsystems, scheduler, VFS, heap, and initrd
-- [Subsystems](Subsystems) – Deep dive into VFS, ATA/FAT32 drivers, and other modules
-- [Roadmap](Roadmap) – Planned features and improvements
-- [Changelog](Changelog) – Notes on past releases and current status
+- [How to Build & Run](How-to-Build-and-Run) - Step-by-step guide to compile and run keonOS
+- [Kernel Architecture](Kernel-Architecture) - Overview of kernel subsystems, scheduler, VFS, heap, and initrd
+- [Subsystems](Subsystems) - Deep dive into VFS, ATA/FAT32 drivers, and other modules
+- [Roadmap](Roadmap) - Planned features and improvements
+- [Changelog](Changelog) - Notes on past releases and current status
 
 ---
 
