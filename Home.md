@@ -17,6 +17,7 @@ It is designed to explore advanced OS concepts, including memory management, cus
 - [Design Philosophy](Design-Philosophy) - Core design choices, trade-offs, and non-goals
 - [License & Usage](License-and-Usage) - Custom GNU GPLv3, permissions, and restrictions
 
+> Note: keonOS is licensed under a custom GNU GPLv3. You must preserve author attributions, mark modified versions, and cannot use the project or author name for publicity without permission. Read the [License & Usage](License-and-Usage) section for more details.
 ---
 
 ## ⚡ Key Features
