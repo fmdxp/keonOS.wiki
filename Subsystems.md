@@ -93,7 +93,7 @@ This creates a single memory-mapped filesystem that the kernel can mount at `/in
 
 ---
 
-# 🔹 Summary
+## 🔹 Summary
 
 * VFS: abstracts filesystems and devices with a unified interface
 * Device Drivers: ATA and other devices expose hardware through `VFSNode`s
