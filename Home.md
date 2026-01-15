@@ -12,6 +12,8 @@ It is designed to explore advanced OS concepts, including memory management, cus
 - [Subsystems](Subsystems) - Deep dive into VFS, ATA/FAT32 drivers, and other modules
 - [Roadmap](Roadmap) - Planned features and improvements
 - [Changelog](Changelog) - Notes on past releases and current status
+- [Design Philosophy](Design-Philosophy) - Core design choices, trade-offs, and non-goals
+- [License & Usage](License-and-Usage) - Custom GNU GPLv3, permissions, and restrictions
 
 ---
 
