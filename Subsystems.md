@@ -14,6 +14,7 @@ This allows multiple filesystem implementations (RAMFS, FAT32, device nodes, etc
 * `cwd_node` – current working directory  
 * `VFSNode` – base class for files, directories, and devices  
 
+Filesystem traversal, creation, and I/O are all routed through `VFSNode` virtual methods.
 
 > Example: opening a file
 
