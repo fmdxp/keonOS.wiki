@@ -52,7 +52,7 @@ This step prepares the bootable ISO using GRUB and includes the initial RAM disk
 
 ---
 
-## Makefile Overview
+## 🔹 Makefile Overview
 
 The Makefile automates compilation and ISO creation. Key points:
 
